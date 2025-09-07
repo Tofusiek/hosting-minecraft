@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="tofy_black">#0B0B0C</color>
+    <color name="tofy_grey">#141517</color>
+    <color name="tofy_grey_2">#1C1D20</color>
+    <color name="tofy_white">#EDEEF0</color>
+    <color name="tofy_accent">#9FB2FF</color>
+</resources>
